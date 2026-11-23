@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-11-23",
  "streams": {
   "isa": [
    {
@@ -11,7 +11,7 @@
    {
     "title": "The Case for a Moratorium on Deep-Sea Mining: The International Seabed Authority, Indigenous Rights, and Marine Ecosystems in the Eastern Pacific",
     "date": "2026-01-14",
-    "venue": "eYLS (Yale Law School)",
+    "venue": "bepress Legal Repository",
     "url": "https://openalex.org/W7124370028"
    }
   ],
@@ -29,10 +29,10 @@
     "url": "https://doi.org/10.1016/j.wateco.2026.100065"
    },
    {
-    "title": "Business interruption risk modeling framework for polymetallic nodule deep-sea mining",
-    "date": "2026-08-14",
-    "venue": "Reliability Engineering & System Safety",
-    "url": "https://doi.org/10.1016/j.ress.2026.113273"
+    "title": "Feasibility Evaluation Method for Deep-Sea Polymetallic Nodule Mining System Based on Logistics Chain Analysis",
+    "date": "2026-10-01",
+    "venue": "Journal of Environmental Accounting and Management",
+    "url": "https://doi.org/10.5890/jeam.2026.12.015"
    }
   ],
   "bbnj": [],
@@ -106,10 +106,10 @@
     "url": "https://doi.org/10.1002/ece3.74606"
    },
    {
-    "title": "Trustworthy Coral Bleaching Classification with Convolutional and Transformer Networks",
-    "date": "2026-10-30",
-    "venue": "Journal of Smart Algorithms and Applications (JSAA)",
-    "url": "https://doi.org/10.66279/dek71h57"
+    "title": "Reef Fishes Persist Despite Multiple Coral Bleaching Events",
+    "date": "2026-11-01",
+    "venue": "Global Ecology and Biogeography",
+    "url": "https://doi.org/10.1111/geb.70345"
    }
   ],
   "amoc": [
