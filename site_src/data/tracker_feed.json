@@ -1,21 +1,14 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "streams": {
-  "isa": [
-   {
-    "title": "Epistemic justice and deep-sea mining: UNCLOS’s facilitation of epistemic diversity the International Seabed Authority’s decision-making process",
-    "date": "2026-10-09",
-    "venue": "Marine Policy",
-    "url": "https://doi.org/10.1016/j.marpol.2026.107312"
-   },
-   {
-    "title": "The Case for a Moratorium on Deep-Sea Mining: The International Seabed Authority, Indigenous Rights, and Marine Ecosystems in the Eastern Pacific",
-    "date": "2026-01-14",
-    "venue": "bepress Legal Repository",
-    "url": "https://openalex.org/W7124370028"
-   }
-  ],
+  "isa": [],
   "noaa-tmc": [
+   {
+    "title": "Design and Operational Performance of Multi-Platform Environmental Monitoring During Deep-Sea Polymetallic Nodule Test Mining",
+    "date": "2026-11-27",
+    "venue": "Journal of Marine Science and Engineering",
+    "url": "https://doi.org/10.3390/jmse14232261"
+   },
    {
     "title": "Harvesting efficiency optimization of multi-manipulator collaboration for hovering deep-sea mining vehicles in polymetallic nodule harvesting",
     "date": "2026-11-12",
@@ -27,12 +20,6 @@
     "date": "2026-11-01",
     "venue": "Water & Ecology",
     "url": "https://doi.org/10.1016/j.wateco.2026.100065"
-   },
-   {
-    "title": "Feasibility Evaluation Method for Deep-Sea Polymetallic Nodule Mining System Based on Logistics Chain Analysis",
-    "date": "2026-10-01",
-    "venue": "Journal of Environmental Accounting and Management",
-    "url": "https://doi.org/10.5890/jeam.2026.12.015"
    }
   ],
   "bbnj": [],
@@ -52,26 +39,7 @@
     "url": "https://doi.org/10.21425/fob.18.163345"
    }
   ],
-  "mapping": [
-   {
-    "title": "Experiencing Sea-Going Opportunities in International Ocean Mapping Inspired by Seabed 2030",
-    "date": "2026-01-01",
-    "venue": "",
-    "url": "https://doi.org/10.13140/rg.2.2.17137.03680"
-   },
-   {
-    "title": "Perspectives From the South Pacific's Papua New Guinea and Kiribati on Ocean Mapping's Importance and How Collaborations Through Seabed 2030 Can Help Achieve Sustainable Ocean Management Goals",
-    "date": "2025-01-21",
-    "venue": "Marine Technology Society Journal",
-    "url": "https://doi.org/10.4031/mtsj.59.2.3"
-   },
-   {
-    "title": "Seabed 2030: Developing an Open-Access Map of the Ocean Floor",
-    "date": "2024-12-20",
-    "venue": "MAINSHEET",
-    "url": "https://doi.org/10.61355/001c.132442"
-   }
-  ],
+  "mapping": [],
   "visual": [
    {
     "title": "The contested curb: a visual exploration of sidewalk appropriation and its health risk in Manila",
@@ -112,25 +80,6 @@
     "url": "https://doi.org/10.1111/geb.70345"
    }
   ],
-  "amoc": [
-   {
-    "title": "Southern Ocean Control on the Relationship Between AMOC Slowdown and ITCZ Shift in CMIP6 Models",
-    "date": "2026-11-14",
-    "venue": "Geophysical Research Letters",
-    "url": "https://doi.org/10.1029/2026gl125573"
-   },
-   {
-    "title": "Hydro-ecological responses to AMOC in North China during Heinrich 4 and 5 stadials",
-    "date": "2026-11-09",
-    "venue": "Quaternary Science Reviews",
-    "url": "https://doi.org/10.1016/j.quascirev.2026.110370"
-   },
-   {
-    "title": "Radiative effects of decreased North America and European aerosols weaken the AMOC via wind-driven freshwater advection",
-    "date": "2026-11-05",
-    "venue": "Journal of Climate",
-    "url": "https://doi.org/10.1175/jcli-d-26-0085.1"
-   }
-  ]
+  "amoc": []
  }
 }
