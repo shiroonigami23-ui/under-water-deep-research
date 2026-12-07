@@ -1,8 +1,27 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "streams": {
-  "isa": [],
+  "isa": [
+   {
+    "title": "Epistemic justice and deep-sea mining: UNCLOS’s facilitation of epistemic diversity the International Seabed Authority’s decision-making process",
+    "date": "2026-10-09",
+    "venue": "Marine Policy",
+    "url": "https://doi.org/10.1016/j.marpol.2026.107312"
+   },
+   {
+    "title": "The Case for a Moratorium on Deep-Sea Mining: The International Seabed Authority, Indigenous Rights, and Marine Ecosystems in the Eastern Pacific",
+    "date": "2026-01-14",
+    "venue": "bepress Legal Repository",
+    "url": "https://openalex.org/W7124370028"
+   }
+  ],
   "noaa-tmc": [
+   {
+    "title": "Analysis of jet mining characteristics of deep-sea polymetallic nodules: Considering the pitch angle of the collector",
+    "date": "2026-12-01",
+    "venue": "Ocean Engineering",
+    "url": "https://doi.org/10.1016/j.oceaneng.2026.129849"
+   },
    {
     "title": "Design and Operational Performance of Multi-Platform Environmental Monitoring During Deep-Sea Polymetallic Nodule Test Mining",
     "date": "2026-11-27",
@@ -14,12 +33,6 @@
     "date": "2026-11-12",
     "venue": "Ocean Engineering",
     "url": "https://doi.org/10.1016/j.oceaneng.2026.129304"
-   },
-   {
-    "title": "Acute Toxicity Assessment of Heavy Metals Arising from Deep-Sea Polymetallic Nodule Mining in Mytilus Coruscus: Bioconcentration, Oxidative Stress, Tissue Damage, and Gene Expression",
-    "date": "2026-11-01",
-    "venue": "Water & Ecology",
-    "url": "https://doi.org/10.1016/j.wateco.2026.100065"
    }
   ],
   "bbnj": [],
@@ -39,7 +52,26 @@
     "url": "https://doi.org/10.21425/fob.18.163345"
    }
   ],
-  "mapping": [],
+  "mapping": [
+   {
+    "title": "Experiencing Sea-Going Opportunities in International Ocean Mapping Inspired by Seabed 2030",
+    "date": "2026-01-01",
+    "venue": "",
+    "url": "https://doi.org/10.13140/rg.2.2.17137.03680"
+   },
+   {
+    "title": "Perspectives From the South Pacific's Papua New Guinea and Kiribati on Ocean Mapping's Importance and How Collaborations Through Seabed 2030 Can Help Achieve Sustainable Ocean Management Goals",
+    "date": "2025-01-21",
+    "venue": "Marine Technology Society Journal",
+    "url": "https://doi.org/10.4031/mtsj.59.2.3"
+   },
+   {
+    "title": "Seabed 2030: Developing an Open-Access Map of the Ocean Floor",
+    "date": "2024-12-20",
+    "venue": "MAINSHEET",
+    "url": "https://doi.org/10.61355/001c.132442"
+   }
+  ],
   "visual": [
    {
     "title": "The contested curb: a visual exploration of sidewalk appropriation and its health risk in Manila",
@@ -62,24 +94,43 @@
   ],
   "bleaching": [
    {
+    "title": "Bleaching and Resilience in Coral Reef Sponges During the Fourth Global Coral Bleaching Event",
+    "date": "2026-12-04",
+    "venue": "Diversity",
+    "url": "https://doi.org/10.3390/d18120767"
+   },
+   {
+    "title": "Contrasting Reorganization of Chaetodontidae Communities Across Mainland-Associated Reefs of Bintan and Oceanic Reefs of Natuna Following The 2016 Global Coral Bleaching Event",
+    "date": "2026-12-03",
+    "venue": "Advances in Biology & Earth Sciences",
+    "url": "https://doi.org/10.62476/abes113997"
+   },
+   {
     "title": "Temporal dynamics of coral bleaching and live coral cover at the Cayman Crown Reef, Gulf of Honduras (2016–2025)",
     "date": "2026-11-10",
     "venue": "Frontiers in Marine Science",
     "url": "https://doi.org/10.3389/fmars.2026.1924894"
-   },
-   {
-    "title": "Marine Heatwave and Extreme Hypoxia Coincide With Rapid Coral Bleaching and Mortality on a Central Red Sea Coral Reef",
-    "date": "2026-11-01",
-    "venue": "Ecology and Evolution",
-    "url": "https://doi.org/10.1002/ece3.74606"
-   },
-   {
-    "title": "Reef Fishes Persist Despite Multiple Coral Bleaching Events",
-    "date": "2026-11-01",
-    "venue": "Global Ecology and Biogeography",
-    "url": "https://doi.org/10.1111/geb.70345"
    }
   ],
-  "amoc": []
+  "amoc": [
+   {
+    "title": "Southern Ocean Control on the Relationship Between AMOC Slowdown and ITCZ Shift in CMIP6 Models",
+    "date": "2026-11-14",
+    "venue": "Geophysical Research Letters",
+    "url": "https://doi.org/10.1029/2026gl125573"
+   },
+   {
+    "title": "Hydro-ecological responses to AMOC in North China during Heinrich 4 and 5 stadials",
+    "date": "2026-11-09",
+    "venue": "Quaternary Science Reviews",
+    "url": "https://doi.org/10.1016/j.quascirev.2026.110370"
+   },
+   {
+    "title": "Radiative effects of decreased North America and European aerosols weaken the AMOC via wind-driven freshwater advection",
+    "date": "2026-11-05",
+    "venue": "Journal of Climate",
+    "url": "https://doi.org/10.1175/jcli-d-26-0085.1"
+   }
+  ]
  }
 }
