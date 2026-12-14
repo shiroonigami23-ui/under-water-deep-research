@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "streams": {
   "isa": [
    {
@@ -74,62 +74,62 @@
   ],
   "visual": [
    {
-    "title": "The contested curb: a visual exploration of sidewalk appropriation and its health risk in Manila",
-    "date": "2026-11-13",
-    "venue": "Cities & Health",
-    "url": "https://doi.org/10.1080/23748834.2026.2758005"
+    "title": "Reading Performance and Visual Exploration in Children and Adolescents with Williams Syndrome: An Exploratory Eye-Tracking Study",
+    "date": "2026-12-11",
+    "venue": "Brain Sciences",
+    "url": "https://doi.org/10.3390/brainsci16121374"
    },
    {
-    "title": "I Don't Have Enough Room to Stretch My Legs -- A Visual Exploration of Black and Queer Identity",
-    "date": "2026-11-10",
-    "venue": "University of North Florida Digital Commons (University of North Florida)",
-    "url": "https://openalex.org/W7225846269"
+    "title": "Eye-Tracking and Visual Exploration Paradigms for Identifying Ocular Markers of Apathy in Behavioral Variant Frontotemporal Dementia and Alzheimer Disease: Protocol for the ECOCAPTURE@HOME-V2 Study",
+    "date": "2026-12-07",
+    "venue": "JMIR Research Protocols",
+    "url": "https://doi.org/10.2196/102779"
    },
    {
-    "title": "Spatial Configuration and Multisensory Experience in Art Exhibitions: Linking Visual Exploration, Cortical Haemodynamics and Soundscape Appraisal",
-    "date": "2026-11-08",
-    "venue": "Buildings",
-    "url": "https://doi.org/10.3390/buildings16214459"
+    "title": "‘Living Is to Hope’: A Phenomenological‐Visual Exploration of Hope Among Patients Receiving Haemodialysis",
+    "date": "2026-12-01",
+    "venue": "Journal of Renal Care",
+    "url": "https://doi.org/10.1111/jorc.70097"
    }
   ],
   "bleaching": [
+   {
+    "title": "Double threat: Benzo[a]pyrene and warming trigger more-than-additive coral bleaching through metabolic and signaling breakdown",
+    "date": "2026-12-12",
+    "venue": "Marine Pollution Bulletin",
+    "url": "https://doi.org/10.1016/j.marpolbul.2026.120681"
+   },
+   {
+    "title": "Skilful global forecasts of coral bleaching and its human-driven component",
+    "date": "2026-12-10",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.25065648"
+   },
    {
     "title": "Bleaching and Resilience in Coral Reef Sponges During the Fourth Global Coral Bleaching Event",
     "date": "2026-12-04",
     "venue": "Diversity",
     "url": "https://doi.org/10.3390/d18120767"
-   },
-   {
-    "title": "Contrasting Reorganization of Chaetodontidae Communities Across Mainland-Associated Reefs of Bintan and Oceanic Reefs of Natuna Following The 2016 Global Coral Bleaching Event",
-    "date": "2026-12-03",
-    "venue": "Advances in Biology & Earth Sciences",
-    "url": "https://doi.org/10.62476/abes113997"
-   },
-   {
-    "title": "Temporal dynamics of coral bleaching and live coral cover at the Cayman Crown Reef, Gulf of Honduras (2016–2025)",
-    "date": "2026-11-10",
-    "venue": "Frontiers in Marine Science",
-    "url": "https://doi.org/10.3389/fmars.2026.1924894"
    }
   ],
   "amoc": [
    {
-    "title": "Southern Ocean Control on the Relationship Between AMOC Slowdown and ITCZ Shift in CMIP6 Models",
-    "date": "2026-11-14",
-    "venue": "Geophysical Research Letters",
-    "url": "https://doi.org/10.1029/2026gl125573"
+    "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+    "date": "2026-12-09",
+    "venue": "Nature",
+    "url": "https://doi.org/10.1038/s41586-026-11361-2"
    },
    {
-    "title": "Hydro-ecological responses to AMOC in North China during Heinrich 4 and 5 stadials",
-    "date": "2026-11-09",
-    "venue": "Quaternary Science Reviews",
-    "url": "https://doi.org/10.1016/j.quascirev.2026.110370"
+    "title": "Colapso da AMOC: simulação mostra risco à segurança global",
+    "date": "2026-12-08",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "url": "https://doi.org/10.5281/zenodo.24950865"
    },
    {
-    "title": "Radiative effects of decreased North America and European aerosols weaken the AMOC via wind-driven freshwater advection",
-    "date": "2026-11-05",
-    "venue": "Journal of Climate",
-    "url": "https://doi.org/10.1175/jcli-d-26-0085.1"
+    "title": "A Lagrangian View of Water Contribution and Property Transformation in the Upper Limb of the AMOC Based on GLORYS12v1",
+    "date": "2026-12-01",
+    "venue": "Journal of Geophysical Research Oceans",
+    "url": "https://doi.org/10.1029/2026jc024470"
    }
   ]
  }
